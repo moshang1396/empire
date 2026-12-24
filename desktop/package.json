@@ -1,0 +1,43 @@
+{
+  "name": "empire-expansion-desktop",
+  "version": "1.0.0",
+  "description": "帝国扩张 · Windows 桌面版",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "build": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.empire.expansion.desktop",
+    "productName": "帝国扩张",
+    "copyright": "Copyright © 2026 帝国扩张",
+    "directories": {
+      "output": "../dist/desktop",
+      "buildResources": "../icons"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "icon.ico"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "../icons/icon.ico",
+      "artifactName": "帝国扩张.exe"
+    },
+    "portable": {
+      "splashImage": null
+    },
+    "compression": "maximum",
+    "asar": true
+  }
+}

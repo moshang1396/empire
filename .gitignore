@@ -1,0 +1,18 @@
+# 依赖与构建输出
+node_modules/
+dist/
+.gradle/
+mobile/android/app/build/
+mobile/android/.gradle/
+/desktop/app/
+
+# 本地配置与日志
+*.log
+local.properties
+.DS_Store
+Thumbs.db
+
+# 签名私钥与本地镜像（严禁提交）
+*.keystore
+*.jks
+local-mirror/

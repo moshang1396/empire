@@ -1,0 +1,16 @@
+{
+	"appId": "com.empire.expansion.mobile",
+	"appName": "帝国扩张",
+	"webDir": "www",
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	},
+	"plugins": {
+		"StatusBar": {
+			"style": "DARK",
+			"backgroundColor": "#1e3a5f"
+		}
+	}
+}
